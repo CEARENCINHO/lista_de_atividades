@@ -1,0 +1,161 @@
+body{
+    margin: 0px;
+    background-color: rgb(102, 255, 255);
+
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+
+
+div{
+    height: fit-content;
+
+    background-color: #fff;
+    align-items: center;
+    width: 20%;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-family: 'Roboto Mono', monospace;
+}
+
+div h1, div form, p{
+    text-align: center;
+}
+h1{
+    margin-bottom: 20px;
+}
+
+section{
+    display: flex;
+    text-align: right;
+    width: 90%;
+    margin: auto;
+    margin-bottom: 10px;
+}
+
+label{
+   width: 30%;
+   font-size: 20px;
+}
+
+.entrada{
+    width: 50%;
+    margin: auto;
+}
+
+.button-enviar{
+    margin-top: 20px;
+    background-color: rgb(0, 195, 0);
+    border-radius: 5px;
+    border-color: rgb(0, 195, 0);
+    padding: 10px 40px;
+    color: #fff;
+    transition: 0.7s ease-in-out;
+}
+
+.button-enviar:hover{
+    background-color: green;
+    transition: 0.7s ease-in-out;
+}
+p{
+    width: 60%;
+    margin: 20px auto 0;
+    height: 50px;
+}
+
+.containe-2{
+    width: 30%;
+}
+
+table{
+    
+    margin: 30px auto;
+    text-align: center;
+
+}
+
+table, th, td {
+  border: 1px solid black;
+}
+
+thead{
+    font-size: 16pxpx;
+}
+
+tbody{
+
+    font-size: 14px;
+}
+
+td{
+    width: 10%;
+}
+
+tbody > tr{
+    padding: 2px 0px;
+    background-color: red;
+    
+}
+
+.tabela-imc > .celula{
+    font-size: 15px;
+}
+
+thead > tr{
+    background-color: #b8cce4;
+}
+
+tbody > tr:nth-child(1) {
+    background-color: #ffff00;
+}
+tbody > tr:nth-child(2) {
+    background-color: #00af50;
+}
+tbody > tr:nth-child(3) {
+    background-color: #f9bf8f;
+}
+tbody > tr:nth-child(4) {
+    background-color: #ff9b09;
+}
+tbody > tr:nth-child(5) {
+    background-color: #ff3737;
+}
+tbody > tr:nth-child(6) {
+    background-color: #ED0800;
+}
+
+
+
+
+
+@media (max-width: 1024px){
+    div{
+        width: 40%;
+    }
+    body{
+        display: flex;
+        flex-direction: column;
+    }
+    .containe-2{
+        width: 40%;
+    }
+}
+
+@media (max-width: 750px) {
+    div{
+        width: 80%;
+    }
+    .containe-2{
+        width: 80%;
+    }
+    .button-enviar:active{
+        background-color: green;
+        transition: 0.5s ease-in-out;
+    }
+}
